@@ -434,3 +434,15 @@ Added 19 November 2026 for follow-up review. This is a BoardGameGeek discussion 
 ### Latest source-watch result — 25 November 2026
 
 [Source watch — 25 November 2026](research-watch-2026-11-25.html) records the September 2026 Lyon report of a four-player Hero Arda game using Julien's pool, which explicitly included Dream Cards. It confirms current Hero Arda play but supplies no card list or quantities and is excluded from the ICE-only master. The latest 2026 Arda forum topic checked is a nine-player Dream Card Minion Arda and is also excluded. No eligible downloadable Hero ICE card pool was found and no canonical quantities changed.
+
+
+### Council of Elrond — Unique Cards in an Arda Deck? (July 2020)
+https://www.councilofelrond.org/forum/viewtopic.php?f=37&t=4276
+
+A nine-post community discussion (4–6 July 2020) about the practical effect of duplicate copies in a shared Arda pool. Participants describe the then-current guidance as up to three copies of a non-unique card and one of a unique card. They debate whether selected additional copies improve access to useful cards or instead enlarge and dilute the shared deck. One argument is that a duplicate unique card in hand may support an attempt to influence away the same unique character/resource already controlled by another player; another warns that duplicate uniques can become dead cards once the unique is in play. These are player strategy observations, not a new card list or an official rules clarification. Use the source list's quantities for a faithful build; document any deliberate duplicates as a separate house variant.
+
+### MeCCG deck library and online Arda support (checked 29 November 2026)
+https://meccg.com/decks/
+https://meccg.com/play-online/
+
+The MeCCG Decks page is a browsable library of conventional constructed and competitive MECCG decks; it is useful for card-selection ideas but is not an Arda shared-pile inventory. The Play Online page describes Mellon as supporting Arda, with decks and saved games stored locally and imports available from Cardnum or GCCG. This is a possible route for examining a user-supplied/exported deck file, but no new publicly downloadable original-ICE Hero Arda deck was located in this check. Do not infer Arda quantities from ordinary constructed lists.

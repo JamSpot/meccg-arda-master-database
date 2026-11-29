@@ -191,6 +191,19 @@ For the Minor Item Offering, check the intended number of copies and any special
 
 Do not “improve” a published list by adding cards during the first build. First assemble and test the source-faithful version. Record proposed changes separately so you can tell whether a later game was played with the published list or your own variant.
 
+### Optional quantity tuning: when to add duplicates
+
+A July 2020 Council of Elrond discussion examines the trade-off between variety and card availability in a shared Arda deck. Participants describe the usual guidance as **up to three copies of a non-unique card and one copy of a unique card**. They disagree about whether adding selected copies makes the game more forgiving or simply makes the shared deck larger and less varied.
+
+The discussion raises two useful considerations:
+
+- **Non-unique utility cards:** extra copies can make broadly useful cards appear more often, but every addition increases the deck and reduces the relative frequency of other cards.
+- **Unique cards:** a second copy in the shared pool may matter if a player wants to attempt to influence away that same unique character or resource from another player. On the other hand, a duplicate can be unusable once the unique card is already in play. This is a strategic discussion, not an official rules clarification.
+
+**Recommended procedure:** build the first version exactly to its published quantities. If testing suggests a change, record it in a separate variant list with the added/removed copies and a new total. Do not silently change the Gandalf Gene baseline or treat a community suggestion as a required quantity.
+
+Source: [Unique Cards in an Arda Deck? — Council of Elrond, 4–6 July 2020](https://www.councilofelrond.org/forum/viewtopic.php?f=37&t=4276).
+
 ## 4. Build the physical piles — practical workflow
 
 Use a large table and work on one pile at a time.

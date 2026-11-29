@@ -240,3 +240,16 @@ See the [23 November research watch](research-watch-2026-11-23.html).
 - The canonical Gene baseline remains 699 explicit copies (METW 552, METD 108, MEDM 32, MELE 6, MEBA 1). The 695 comparison and two blank quantities remain unresolved.
 
 See [24 November research watch](research-watch-2026-11-24.html) and [Comparison Lists](comparison-lists.html#chansterling--2018-hero-play-deck-component-reviewed-24-november-2026).
+
+
+## Latest source-watch result — 29 November 2026
+
+- Reviewed the nine-post [Unique Cards in an Arda Deck?](https://www.councilofelrond.org/forum/viewtopic.php?f=37&t=4276) discussion (4–6 July 2020). It adds useful card-quantity design context but no decklist: participants discuss the usual one-copy unique / up-to-three non-unique guidance, the trade-off between more copies and a larger, less varied shared deck, and the possible use of a duplicate unique card when attempting to influence it away. These are community strategy observations, not an official ruling.
+- Added the discussion to Sources & Downloads and the physical deck-construction guide. The guide now recommends keeping the published source quantities intact for the first build and recording all quantity tuning as a separate variant.
+- Rechecked the Council of Elrond Arda forum index (46 topics). Its newest 2026 topic is a Dream Card Minion Arda list; the 2025 Northern Exposure topic is also a Dream Card Hero-alignment variant. Both are excluded. No new qualifying original-ICE Hero Arda card pool or complete downloadable deck was found.
+- Rechecked BGG's 69-file MECCG archive. The Arda deck example remains the known Jose-san XLS candidate; the Arda Revised and Compiled Arda Ruleset files are rules references, not quantity lists.
+- Checked the current MeCCG Decks library and Play Online page. The former is a conventional constructed-deck archive, not an Arda pool; the latter documents Mellon support for Arda and local deck/saved-game files, with Cardnum/GCCG import. This is a possible future file-inspection route, not a new public Arda list.
+- Thorondor's 2015 no-rares XLS remains listed but its binary attachment is inaccessible from this retrieval environment. Jose-san's original BGG attachment hash and a complete BanalityBob export remain outstanding.
+- No card quantities changed. Gandalf Gene remains 699 explicit copies: METW 552, METD 108, MEDM 32, MELE 6 and MEBA 1. The 695-copy community comparison, two blank quantities and four-copy discrepancy remain unresolved.
+
+See the [29 November research watch](research-watch-2026-11-29.html).
