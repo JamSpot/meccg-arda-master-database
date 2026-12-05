@@ -41,11 +41,11 @@ The [First Solo Arda Game walkthrough](docs/arda-solo-first-game.html) now inclu
 
 In the Arda Basic Game, all players draw from the same shared decks. It is designed for 2–7 players, encourages improvisation and trading, and uses a different preparation and play structure from conventional constructed Hero-vs-Hazard MECCG. The standard shared piles are the Play Deck, MP Deck, Roving Character Deck and Minor Item Offering Deck.
 
-## Latest research update — 29 November 2026
+## Latest research update — 5 December 2026
 
-A review of the 2020 **Unique Cards in an Arda Deck?** discussion adds practical guidance on duplicate quantities: more copies can improve access to useful cards, but enlarge and dilute the shared pool; duplicate unique cards may have a role in influence-away attempts but can also become dead cards. This is community strategy discussion, not a new decklist or official ruling. The deck-construction guide now recommends preserving published quantities for the first build and recording all tuning as a separate variant. No new qualifying original-ICE Hero Arda card pool was found; the canonical Gene quantities remain unchanged at 699 explicit copies.
+A provenance review of the 2010 **Cards for Arda Expanded World** thread confirms that its additional cards are custom Magic Set Editor creations, not original ICE printings. The thread documents print-ready PDFs and MSE source files, plus a 1.77 MiB character ZIP; the old MegaUpload PDF links are no longer useful. These materials are catalogued as an optional custom-card resource and excluded from the physical ICE-only inventory. No new qualifying original-ICE Hero Arda quantity list was found; Gandalf Gene remains at 699 explicit copies pending reconciliation with the independently reported 695.
 
-[Read the 29 November research watch](docs/research-watch-2026-11-29.html) · [Review the deck-construction guidance](docs/building-arda-decks.html) · [Sources and downloads](docs/sources.html).
+[Read the 5 December research watch](docs/research-watch-2026-12-05.html) · [Review sources and downloads](docs/sources.html).
 
 ## Previous research update — 27 November 2026
 
