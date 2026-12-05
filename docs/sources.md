@@ -446,3 +446,8 @@ https://meccg.com/decks/
 https://meccg.com/play-online/
 
 The MeCCG Decks page is a browsable library of conventional constructed and competitive MECCG decks; it is useful for card-selection ideas but is not an Arda shared-pile inventory. The Play Online page describes Mellon as supporting Arda, with decks and saved games stored locally and imports available from Cardnum or GCCG. This is a possible route for examining a user-supplied/exported deck file, but no new publicly downloadable original-ICE Hero Arda deck was located in this check. Do not infer Arda quantities from ordinary constructed lists.
+
+### Council of Elrond — Cards for Arda Expanded World (2010; scope clarification reviewed 5 December 2026)
+https://www.councilofelrond.org/forum/viewtopic.php?f=37&t=1345
+
+Thorsten the Traveller's 2010 thread documents a separate set of custom Arda Expanded World cards made with Magic Set Editor. The first post says the custom cards were revised for clarity and that print-ready PDFs and MSE source files were made available; it also lists a downloadable character ZIP attachment (1.77 MiB). The old MegaUpload PDF links are dead, while the thread points to the GCCG SVN/MSE files for the broader custom-card collection. This is **not** an original-ICE card pool or a standard Arda quantity list. Keep these custom cards and their files outside the physical ICE-only master inventory. The thread also clarifies that references to Dream Card/Virtual Card sets in the follow-up discussion should not be confused with the core Arda format.
